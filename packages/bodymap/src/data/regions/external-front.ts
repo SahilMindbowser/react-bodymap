@@ -1,0 +1,25 @@
+import type { RegionDefinition } from '../../types'
+
+export const externalFront: RegionDefinition[] = [
+  { id: 'head', name: 'Head / Face', system: 'neurological', color: '#f4d3b8', d: 'M 110,8 C 95,8 86,22 86,42 C 86,52 90,60 96,64 L 96,72 L 124,72 L 124,64 C 132,60 136,52 136,42 C 136,22 125,8 110,8 Z', snomedCode: '69536005' },
+  { id: 'neck', name: 'Neck (front)', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 96,72 L 96,86 L 124,86 L 124,72 Z', snomedCode: '45048000' },
+  { id: 'shoulder-l', name: 'Left shoulder', system: 'musculoskeletal', color: '#d99c79', d: 'M 78,80 C 70,84 64,92 60,102 L 78,108 L 92,90 L 96,86 L 96,80 Z', side: 'left', snomedCode: '917750009' },
+  { id: 'shoulder-r', name: 'Right shoulder', system: 'musculoskeletal', color: '#d99c79', d: 'M 142,80 C 150,84 156,92 160,102 L 142,108 L 128,90 L 124,86 L 124,80 Z', side: 'right', snomedCode: '917750009' },
+  { id: 'chest', name: 'Chest', system: 'cardiovascular', color: '#f4d3b8', d: 'M 78,108 L 78,150 L 142,150 L 142,108 L 124,86 L 96,86 Z', snomedCode: '51185008' },
+  { id: 'upper-arm-l', name: 'Left upper arm', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 60,102 L 55,150 L 50,180 L 70,180 L 72,150 L 78,108 Z', side: 'left', snomedCode: '368209003' },
+  { id: 'upper-arm-r', name: 'Right upper arm', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 160,102 L 165,150 L 170,180 L 150,180 L 148,150 L 142,108 Z', side: 'right', snomedCode: '368209003' },
+  { id: 'forearm-l', name: 'Left forearm', system: 'musculoskeletal', color: '#d99c79', d: 'M 50,180 L 48,238 L 64,238 L 70,180 Z', side: 'left', snomedCode: '14975008' },
+  { id: 'forearm-r', name: 'Right forearm', system: 'musculoskeletal', color: '#d99c79', d: 'M 170,180 L 172,238 L 156,238 L 150,180 Z', side: 'right', snomedCode: '14975008' },
+  { id: 'hand-l', name: 'Left hand', system: 'musculoskeletal', color: '#f4d3b8', d: 'M 48,238 C 44,246 46,260 54,262 C 62,262 66,254 66,246 L 64,238 Z', side: 'left', snomedCode: '85562004' },
+  { id: 'hand-r', name: 'Right hand', system: 'musculoskeletal', color: '#f4d3b8', d: 'M 172,238 C 176,246 174,260 166,262 C 158,262 154,254 154,246 L 156,238 Z', side: 'right', snomedCode: '85562004' },
+  { id: 'abdomen', name: 'Abdomen', system: 'digestive', color: '#e6bd9c', d: 'M 78,150 L 76,200 L 144,200 L 142,150 Z', snomedCode: '818983003' },
+  { id: 'pelvis', name: 'Pelvis / Groin', system: 'musculoskeletal', color: '#d99c79', d: 'M 76,200 L 72,250 L 110,260 L 148,250 L 144,200 Z', snomedCode: '12921003' },
+  { id: 'thigh-l', name: 'Left thigh', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 72,250 L 78,340 L 109,340 L 110,260 Z', side: 'left', snomedCode: '61396006' },
+  { id: 'thigh-r', name: 'Right thigh', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 110,260 L 111,340 L 142,340 L 148,250 Z', side: 'right', snomedCode: '61396006' },
+  { id: 'knee-l', name: 'Left knee', system: 'musculoskeletal', color: '#d99c79', d: 'M 78,340 L 80,360 L 109,360 L 109,340 Z', side: 'left', snomedCode: '67570004' },
+  { id: 'knee-r', name: 'Right knee', system: 'musculoskeletal', color: '#d99c79', d: 'M 111,340 L 111,360 L 140,360 L 142,340 Z', side: 'right', snomedCode: '67570004' },
+  { id: 'shin-l', name: 'Left shin / calf', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 80,360 L 84,440 L 109,440 L 109,360 Z', side: 'left', snomedCode: '32696007' },
+  { id: 'shin-r', name: 'Right shin / calf', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 111,360 L 111,440 L 136,440 L 140,360 Z', side: 'right', snomedCode: '32696007' },
+  { id: 'foot-l', name: 'Left foot', system: 'musculoskeletal', color: '#d99c79', d: 'M 84,440 L 82,455 C 80,462 86,465 92,463 L 106,460 L 108,440 Z', side: 'left', snomedCode: '56459004' },
+  { id: 'foot-r', name: 'Right foot', system: 'musculoskeletal', color: '#d99c79', d: 'M 136,440 L 138,455 C 140,462 134,465 128,463 L 114,460 L 112,440 Z', side: 'right', snomedCode: '56459004' },
+]

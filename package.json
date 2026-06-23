@@ -1,0 +1,15 @@
+{
+  "name": "react-bodymap-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@clinical/react-bodymap-demo",
+    "build": "npm run build --workspace=@clinical/react-bodymap && npm run build --workspace=@clinical/react-bodymap-demo",
+    "test": "npm run test --workspace=@clinical/react-bodymap",
+    "lint": "npm run lint --workspaces --if-present"
+  }
+}

@@ -1,0 +1,28 @@
+import type { RegionDefinition } from '../../types'
+
+export const externalBack: RegionDefinition[] = [
+  { id: 'head-back', name: 'Back of head', system: 'neurological', color: '#f4d3b8', d: 'M 110,8 C 95,8 86,22 86,42 C 86,52 90,60 96,64 L 96,72 L 124,72 L 124,64 C 132,60 136,52 136,42 C 136,22 125,8 110,8 Z', snomedCode: '69536005' },
+  { id: 'neck-back', name: 'Nape / Neck', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 96,72 L 96,86 L 124,86 L 124,72 Z', snomedCode: '45048000' },
+  { id: 'shoulder-l-back', name: 'Left shoulder (back)', system: 'musculoskeletal', color: '#d99c79', d: 'M 78,80 C 70,84 64,92 60,102 L 78,108 L 92,90 L 96,86 L 96,80 Z', side: 'left', snomedCode: '917750009' },
+  { id: 'shoulder-r-back', name: 'Right shoulder (back)', system: 'musculoskeletal', color: '#d99c79', d: 'M 142,80 C 150,84 156,92 160,102 L 142,108 L 128,90 L 124,86 L 124,80 Z', side: 'right', snomedCode: '917750009' },
+  { id: 'scapula-l', name: 'Left scapula', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 78,108 L 78,140 L 108,140 L 108,108 Z', side: 'left', snomedCode: '79601000' },
+  { id: 'scapula-r', name: 'Right scapula', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 112,108 L 112,140 L 142,140 L 142,108 Z', side: 'right', snomedCode: '79601000' },
+  { id: 'mid-back', name: 'Mid back', system: 'musculoskeletal', color: '#d99c79', d: 'M 78,140 L 78,180 L 142,180 L 142,140 Z', snomedCode: '77568009' },
+  { id: 'lower-back', name: 'Lower back / Lumbar', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 78,180 L 76,210 L 144,210 L 142,180 Z', snomedCode: '37822005' },
+  { id: 'upper-arm-l-back', name: 'Left upper arm', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 60,102 L 55,150 L 50,180 L 70,180 L 72,150 L 78,108 Z', side: 'left', snomedCode: '368209003' },
+  { id: 'upper-arm-r-back', name: 'Right upper arm', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 160,102 L 165,150 L 170,180 L 150,180 L 148,150 L 142,108 Z', side: 'right', snomedCode: '368209003' },
+  { id: 'forearm-l-back', name: 'Left forearm', system: 'musculoskeletal', color: '#d99c79', d: 'M 50,180 L 48,238 L 64,238 L 70,180 Z', side: 'left', snomedCode: '14975008' },
+  { id: 'forearm-r-back', name: 'Right forearm', system: 'musculoskeletal', color: '#d99c79', d: 'M 170,180 L 172,238 L 156,238 L 150,180 Z', side: 'right', snomedCode: '14975008' },
+  { id: 'hand-l-back', name: 'Left hand (back)', system: 'musculoskeletal', color: '#f4d3b8', d: 'M 48,238 C 44,246 46,260 54,262 C 62,262 66,254 66,246 L 64,238 Z', side: 'left', snomedCode: '85562004' },
+  { id: 'hand-r-back', name: 'Right hand (back)', system: 'musculoskeletal', color: '#f4d3b8', d: 'M 172,238 C 176,246 174,260 166,262 C 158,262 154,254 154,246 L 156,238 Z', side: 'right', snomedCode: '85562004' },
+  { id: 'glute-l', name: 'Left gluteus', system: 'musculoskeletal', color: '#d99c79', d: 'M 76,210 C 70,235 78,258 110,260 L 110,210 Z', side: 'left', snomedCode: '362677007' },
+  { id: 'glute-r', name: 'Right gluteus', system: 'musculoskeletal', color: '#d99c79', d: 'M 144,210 C 150,235 142,258 110,260 L 110,210 Z', side: 'right', snomedCode: '362677007' },
+  { id: 'hamstring-l', name: 'Left hamstring', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 72,250 L 78,340 L 109,340 L 110,260 Z', side: 'left', snomedCode: '61396006' },
+  { id: 'hamstring-r', name: 'Right hamstring', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 110,260 L 111,340 L 142,340 L 148,250 Z', side: 'right', snomedCode: '61396006' },
+  { id: 'knee-l-back', name: 'Left knee (back)', system: 'musculoskeletal', color: '#d99c79', d: 'M 78,340 L 80,360 L 109,360 L 109,340 Z', side: 'left', snomedCode: '67570004' },
+  { id: 'knee-r-back', name: 'Right knee (back)', system: 'musculoskeletal', color: '#d99c79', d: 'M 111,340 L 111,360 L 140,360 L 142,340 Z', side: 'right', snomedCode: '67570004' },
+  { id: 'calf-l', name: 'Left calf', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 80,360 L 84,440 L 109,440 L 109,360 Z', side: 'left', snomedCode: '32696007' },
+  { id: 'calf-r', name: 'Right calf', system: 'musculoskeletal', color: '#e6bd9c', d: 'M 111,360 L 111,440 L 136,440 L 140,360 Z', side: 'right', snomedCode: '32696007' },
+  { id: 'heel-l', name: 'Left heel', system: 'musculoskeletal', color: '#d99c79', d: 'M 84,440 L 82,455 C 80,462 86,465 92,463 L 106,460 L 108,440 Z', side: 'left', snomedCode: '56459004' },
+  { id: 'heel-r', name: 'Right heel', system: 'musculoskeletal', color: '#d99c79', d: 'M 136,440 L 138,455 C 140,462 134,465 128,463 L 114,460 L 112,440 Z', side: 'right', snomedCode: '56459004' },
+]

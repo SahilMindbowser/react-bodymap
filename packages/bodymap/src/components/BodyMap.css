@@ -1,0 +1,141 @@
+.bodymap {
+  --bodymap-skin-fill: #f4d3b8;
+  --bodymap-skin-stroke: #8a7565;
+  --bodymap-selected-stroke: #d4537e;
+  --bodymap-ghost-fill: #f5ece4;
+  --bodymap-ghost-stroke: #c9b6a5;
+  --bodymap-tooltip-bg: rgba(26, 26, 26, 0.95);
+  --bodymap-tooltip-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bodymap__svg {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  display: block;
+}
+
+.bodymap__region {
+  cursor: pointer;
+  transition: filter 0.2s, stroke-width 0.2s, fill-opacity 0.15s;
+  stroke: var(--bodymap-skin-stroke);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+}
+
+.bodymap__region:hover:not(.bodymap__region--disabled) {
+  filter: brightness(0.92);
+}
+
+.bodymap__region--selected {
+  stroke: var(--bodymap-selected-stroke) !important;
+  stroke-width: 2.2 !important;
+  filter: brightness(1.05);
+}
+
+.bodymap__region--internal {
+  stroke: #3a3a3a;
+}
+
+.bodymap__region--internal:hover:not(.bodymap__region--disabled) {
+  filter: brightness(1.1);
+}
+
+.bodymap__region--hit {
+  fill-opacity: 0;
+  stroke: transparent;
+  stroke-width: 1;
+}
+
+.bodymap__region--hit:hover:not(.bodymap__region--disabled) {
+  fill-opacity: 0.35;
+  stroke: var(--bodymap-selected-stroke);
+  stroke-width: 1.5;
+  filter: none;
+}
+
+.bodymap__region--hit.bodymap__region--selected {
+  fill-opacity: 0.5;
+  stroke: var(--bodymap-selected-stroke) !important;
+  stroke-width: 2 !important;
+}
+
+.bodymap__region--disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.bodymap__region--readonly {
+  cursor: default;
+}
+
+.bodymap__ghost {
+  fill: var(--bodymap-ghost-fill);
+  stroke: var(--bodymap-ghost-stroke);
+  stroke-width: 0.8;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.bodymap__figure {
+  pointer-events: none;
+}
+
+.bodymap__tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--bodymap-tooltip-bg);
+  color: var(--bodymap-tooltip-color);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  z-index: 9999;
+  transform: translate(-50%, -130%);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.bodymap__tooltip-system {
+  display: block;
+  font-size: 10px;
+  font-weight: 400;
+  color: #c8c8c8;
+  text-transform: capitalize;
+  margin-top: 2px;
+}
+
+.bodymap--fit {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+}
+
+.bodymap--fit .bodymap__svg {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: 100%;
+}
+
+.bodymap--thumbnail {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.bodymap--thumbnail .bodymap__svg {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bodymap__region {
+    transition: none;
+  }
+}
